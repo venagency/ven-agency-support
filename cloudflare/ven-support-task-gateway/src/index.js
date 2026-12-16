@@ -364,7 +364,7 @@ async function createAiReply(env, site, payload) {
 			'Content-Type': 'application/json',
 		},
 		body: JSON.stringify({
-			model: site.aiModel || env.OPENAI_MODEL || 'gpt-5-mini',
+			model: site.aiModel || env.OPENAI_MODEL || 'gpt-6.1-terra',
 			input: [
 				{
 					role: 'developer',
